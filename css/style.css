@@ -11,11 +11,38 @@
 }
 
 #title {
-    font-size: 320px;
-    height: 1850px;
-    color: #ff751f;
-    text-align: center;
-    padding-top: 175px;
+  font-size: 320px;
+  height: 1850px;
+  color: #ff751f;
+  left: 25px;
+  top: 200px;
+  font-weight: 600;
+  position: fixed;
+}
+
+#subtitle1 {
+  font-size: 60px;
+  color: #e7e7d8;
+  left: 100px;
+  top: 150px;
+  font-weight: 1000;
+  position: fixed;
+}
+
+#subtitle2 {
+  font-size: 60px;
+  color: #e7e7d8;
+  left: 100px;
+  bottom: 150px;
+  font-weight: 600;
+  position: fixed;
+}
+
+img {
+  position: absolute;
+  height: 720px;
+  left: 579px;
+  top: 191px;
 }
 
 body {
